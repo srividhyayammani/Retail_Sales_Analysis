@@ -53,7 +53,7 @@ Open `Sales Date analysis.pbit` in Power BI Desktop and configure the data sourc
 
 ## Data and attribution
 
-The included Rossmann files are the dataset files supplied with this project. Preserve their original attribution/licence terms when redistributing or publishing derivatives. The separate `E_commer.ipynb` workflow expects an Online Retail dataset that is not included here; do not assume it is the same dataset as Rossmann.
+The included Rossmann files are the dataset files supplied with this project. Preserve their original attribution/licence terms when redistributing or publishing derivatives.
 
 ## Author
 
