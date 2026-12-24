@@ -12,7 +12,6 @@ A retail analytics project using the Rossmann Store Sales dataset. It combines P
 | `notebooks_03_eda.ipynb` | Exploratory analysis notebook |
 | `retail_analysis.py` | Reusable validation, merge, calendar features and sales summaries |
 | `Sales Date analysis.pbit` | Power BI report template |
-| `E_commer.ipynb` | Separate Online Retail customer RFM/segmentation experiment; requires an external `Online_Retail.csv` file |
 
 ## Python setup
 
